@@ -1,5 +1,4 @@
-# human_activity_recognizer
-developed a android app that recognizes the task that you are preforming right now (sitting,standing,walking,running,climbing stairs, descending stairs)
+developed a android app that recognizes the task that you are preforming (sitting,standing,walking,running,climbing stairs, descending stairs)
 # Real-Time Human Activity Recognition (HAR) — Android Sensor App
 
 A real-time Human Activity Recognition (HAR) Android application and machine learning pipeline built using **Java**, **XML**, **1D Kalman Filtering**, and a **Support Vector Machine (SVM)** classifier trained on personally recorded smartphone inertial data.
